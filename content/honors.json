@@ -1,0 +1,32 @@
+{
+  "_how_to_edit": "Newest first. Run python3 build.py after editing.",
+  "funding": [
+    {
+      "when": "2026 to 2027",
+      "what": "American Heart Association Postdoctoral Fellowship",
+      "detail": "Development of high-resolution creatine map with CEST MRI to assess brain mitochondrial dysfunction after cardiac arrest."
+    }
+  ],
+  "awards": [
+    { "when": "2025", "items": [
+      "Siebel Scholar, Class of 2026",
+      "First place, oral presentation (application track), CEST Study Group, ISMRM",
+      "Second place, oral presentation, Psychiatry Study Group, ISMRM",
+      "Alpha Eta Mu Beta, the National Biomedical Engineering Honor Society",
+      "Junior Investigator Travel Grant, International Stroke Conference"
+    ] },
+    { "when": "2024", "items": [
+      "Best oral presentation, CEST Conference",
+      "Editor’s pick, <em>Magnetic Resonance in Medicine</em>, January issue"
+    ] },
+    { "when": "2023", "items": [
+      "Young Investigator Award (third prize), Overseas Chinese Society of Magnetic Resonance in Medicine",
+      "Third place, oral presentation (technique track), CEST Study Group, ISMRM",
+      "Student Spotlight, Johns Hopkins Graduate Student Association",
+      "Trainee Registration Grant, World Molecular Imaging Congress",
+      "Educational stipend, ISMRM, awarded 2023, 2024 and 2025"
+    ] },
+    { "when": "2021", "items": [ "Valedictorian, class of 2021, Fudan University" ] },
+    { "when": "2018 and 2020", "items": [ "National Scholarship, Ministry of Education of China" ] }
+  ]
+}

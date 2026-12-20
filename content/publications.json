@@ -1,0 +1,161 @@
+{
+  "_how_to_edit": "One entry per paper, newest first. Wrap your own name in [[double brackets]] to bold it. To add a figure, save it as assets/img/papers/NAME.jpg (or .png) and set 'image' to NAME, with a one-line description in 'alt'. An optional NAME-thumb.jpg (640x480) is used as the small picture if present. Leave 'image' empty to show a plain journal tile instead. Set 'selected' to true to also show the paper on the home page. Run python3 build.py after editing.",
+  "papers": [
+    {
+      "year": 2026,
+      "title": "High-temporal-resolution monitoring of creatine and phosphocreatine dynamics in skeletal muscle using ultrafast Z-spectroscopy (UFZ) CEST MRI at 3T",
+      "authors": "Ju L, Samuel TJ, Schär M, [[Wang K]], Wu Y, Weiss RG, Xu J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "96, 1798–1805",
+      "doi": "10.1002/mrm.70464",
+      "image": "",
+      "selected": false
+    },
+    {
+      "year": 2026,
+      "title": "Rapid tissue–CSF water exchange in the human brain revealed by magnetization transfer indirect spin labeling",
+      "authors": "Wu Y, [[Wang K]], Ju L, Li A, Qin Q, Xu F, Lin DDM, Kleinberg L, Xu J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "95, 3270–3283",
+      "doi": "10.1002/mrm.70298",
+      "image": "",
+      "selected": false
+    },
+    {
+      "year": 2026,
+      "title": "Evaluating the effectiveness of distortion self-correction for CEST-EPI",
+      "authors": "Liu Y, Park SW, Law LH, [[Wang K]], Ju L, Xu J, Chan KWY, Huang J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "95, 555–568",
+      "doi": "10.1002/mrm.70048",
+      "image": "",
+      "selected": false
+    },
+    {
+      "year": 2025,
+      "title": "Creatine-weighted imaging in patients with Parkinson’s disease",
+      "authors": "[[Wang K]], Yadav NN, Yang Z, Dawson TM, van Zijl P, Mills KA, Xu J, Prasuhn J",
+      "journal": "npj Parkinson’s Disease",
+      "cite": "11, 358",
+      "doi": "10.1038/s41531-025-01203-9",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12738562/",
+      "summary": "In people with Parkinson’s disease, creatine-weighted signal was lower in the caudate nucleus than in healthy controls, and signal in the thalamus was associated with motor severity.",
+      "image": "parkinsons",
+      "alt": "Scatter plot of creatine-weighted signal in a thalamic region against motor severity score in people with Parkinson’s disease, with a fitted line sloping downward",
+      "selected": true
+    },
+    {
+      "year": 2025,
+      "title": "Cerebrospinal fluid flow within ventricles and subarachnoid space evaluated by velocity selective spin labeling MRI",
+      "authors": "Wu Y, Xu F, Zhu D, Li AM, [[Wang K]], Qin Q, Xu J",
+      "journal": "NeuroImage",
+      "cite": "309, 121095",
+      "doi": "10.1016/j.neuroimage.2025.121095",
+      "image": "",
+      "selected": false
+    },
+    {
+      "year": 2025,
+      "title": "Elucidating metabolite and pH variations in stroke through guanidino, amine and amide CEST MRI: a comparative multi-field study at 9.4T and 3T",
+      "authors": "[[Wang K]]†, Ju L†, Qiao G, Liang Y, Wu Y, Chu C, Rogers J, Li Y, Cao S, Dawson VL, Dawson TM, Walczak P, Xu J",
+      "journal": "NeuroImage",
+      "cite": "305, 120993",
+      "doi": "10.1016/j.neuroimage.2024.120993",
+      "summary": "Guanidino, amine and amide CEST were compared in permanent and transient stroke models at 9.4 T and 3 T, tracking an energy metabolite, neurotransmitters and pH inside the lesion.",
+      "image": "stroke",
+      "alt": "Maps of a mouse brain after transient stroke at 9.4 T: diffusion, T1, guanidino CEST and amine CEST, with the lesion outlined",
+      "selected": true
+    },
+    {
+      "year": 2025,
+      "title": "Mitochondrial oxidative phosphorylation capacity in skeletal muscle measured by ultrafast Z-spectroscopy (UFZ) MRI at 3T",
+      "authors": "Ju L, Schär M, [[Wang K]], Li A, Wu Y, Samuel TJ, Ganji S, van Zijl PCM, Yadav NN, Weiss RG, Xu J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "93(3), 1273–1284",
+      "doi": "10.1002/mrm.30354",
+      "image": "",
+      "selected": false
+    },
+    {
+      "year": 2024,
+      "title": "Whole-cerebrum guanidino and amide CEST mapping at 3 T by a 3D stack-of-spirals gradient echo acquisition",
+      "authors": "[[Wang K]], Ju L, Song Y, Blair L, Xie K, Liu C, Li AM, Zhu D, Xu F, Liu G, Heo HY, Yadav NN, Oeltzschner G, Edden RAE, Qin Q, Kamson DO, Xu J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "92(4), 1456–1470",
+      "doi": "10.1002/mrm.30134",
+      "summary": "A 3D stack-of-spirals acquisition maps guanidino and amide CEST across the whole cerebrum at 3 T in about five minutes.",
+      "image": "spirals",
+      "alt": "Guanidino CEST maps of a healthy human brain at 3 T, shown as axial slices from the base of the brain to the top",
+      "selected": true
+    },
+    {
+      "year": 2024,
+      "title": "Deep-learning-based super-resolution for accelerating chemical exchange saturation transfer MRI",
+      "authors": "Pemmasani Prabakaran RS, Park SW, Lai JHC, [[Wang K]], Xu J, Chen Z, Ilyas AO, Liu H, Huang J, Chan KWY",
+      "journal": "NMR in Biomedicine",
+      "cite": "37(8), e5130",
+      "doi": "10.1002/nbm.5130",
+      "image": "",
+      "selected": false
+    },
+    {
+      "year": 2024,
+      "title": "Simultaneous creatine and phosphocreatine mapping of skeletal muscle by CEST MRI at 3T",
+      "authors": "Ju L†, [[Wang K]]†, Schär M, Xu S, Rogers J, Zhu D, Qin Q, Weiss RG, Xu J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "91(3), 942–954",
+      "doi": "10.1002/mrm.29907",
+      "summary": "Creatine and phosphocreatine were mapped in the same scan at 3 T, validated in mouse muscle before and after death and demonstrated in human skeletal muscle.",
+      "image": "muscle",
+      "alt": "CEST maps of human skeletal muscle at 3 T, shown as rows of axial slices through the lower leg",
+      "selected": true
+    },
+    {
+      "year": 2024,
+      "title": "Creatine mapping of the brain at 3T by CEST MRI",
+      "authors": "[[Wang K]], Huang J, Ju L, Xu S, Gullapalli RP, Liang Y, Rogers J, Li Y, van Zijl PCM, Weiss RG, Chan KWY, Xu J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "91(1), 51–60",
+      "doi": "10.1002/mrm.29876",
+      "note": "Editor’s pick, January 2024",
+      "summary": "Creatine-deficient mice showed how much of the 2 ppm guanidino signal comes from creatine, establishing creatine-weighted CEST imaging of the brain at 3 T.",
+      "image": "creatine-3t",
+      "alt": "CEST spectra of wild-type and creatine-deficient mouse brain at 3 T. The two curves separate at 2 ppm, the creatine signal",
+      "selected": true
+    },
+    {
+      "year": 2023,
+      "title": "The exchange rate of creatine CEST in mouse brain",
+      "authors": "Zhang Z†, [[Wang K]]†, Park S, Li A, Li Y, Weiss RG, Xu J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "90(2), 373–384",
+      "doi": "10.1002/mrm.29662",
+      "note": "Among the journal’s ten most-cited papers of 2023",
+      "summary": "The guanidino protons of creatine exchange with water far more slowly in the living mouse brain than phantom studies had suggested.",
+      "image": "exchange-rate",
+      "alt": "CEST difference spectrum of a mouse brain with fitted amide, amine and guanidino peaks",
+      "selected": true
+    },
+    {
+      "year": 2023,
+      "title": "Visualizing slow internal relaxations in a two-dimensional glassy system",
+      "authors": "Chen Y, Ye Z, [[Wang K]], Huang J, Tong H, Jin Y, Chen K, Tanaka H, Tan P",
+      "journal": "Nature Physics",
+      "cite": "19(7), 969–977",
+      "doi": "10.1038/s41567-023-02016-4",
+      "image": "",
+      "selected": false
+    },
+    {
+      "year": 2023,
+      "title": "Guanidinium and amide CEST mapping of human brain by high spectral resolution CEST at 3 T",
+      "authors": "[[Wang K]], Park S, Kamson DO, Li Y, Liu G, Xu J",
+      "journal": "Magnetic Resonance in Medicine",
+      "cite": "89(1), 177–191",
+      "doi": "10.1002/mrm.29440",
+      "summary": "High-spectral-resolution CEST made it possible to map guanidino and amide signals in the human brain at 3 T.",
+      "image": "",
+      "selected": false
+    }
+  ]
+}

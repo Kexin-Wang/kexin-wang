@@ -1,0 +1,98 @@
+{
+  "_how_to_edit": "Text for the home, biography and research pages. Run python3 build.py after editing.",
+  "name": "Kexin Wang",
+  "suffix": "PhD",
+  "role": "Postdoctoral Scientist",
+  "affiliations": [
+    "Biomedical Imaging Research Institute",
+    "Cedars-Sinai Medical Center, Los Angeles"
+  ],
+  "keywords": [
+    "CEST MRI",
+    "Creatine mapping",
+    "Brain energy metabolism",
+    "Pulse sequence development",
+    "Stroke and brain injury",
+    "Imaging biomarkers"
+  ],
+  "links": {
+    "scholar": "https://scholar.google.com/citations?user=-2pVtDQAAAAJ&hl=en",
+    "pubmed": "https://www.ncbi.nlm.nih.gov/myncbi/kexin.wang.1/bibliography/public/",
+    "linkedin": "https://www.linkedin.com/in/kexin-wang-500a38178/"
+  },
+  "email": { "user": "Kexin.Wang", "domain": "cshs.org" },
+  "description": "Kexin Wang, PhD, Postdoctoral Scientist at the Biomedical Imaging Research Institute, Cedars-Sinai Medical Center. MRI methods that map brain metabolism without contrast agents.",
+  "updated": "December 2026",
+
+  "about": [
+    "I am a postdoctoral scientist at the Biomedical Imaging Research Institute at Cedars-Sinai Medical Center, where I work with Dr. Debiao Li as an American Heart Association Postdoctoral Fellow.",
+    "I develop MRI methods that map the brain’s metabolism without contrast agents. My work centers on chemical exchange saturation transfer (CEST) MRI, which detects low-concentration molecules such as creatine through the water signal that every scanner already measures. During my PhD at Johns Hopkins University I developed guanidino CEST (GuanCEST) for creatine-weighted imaging and took it from mouse models to whole-brain scans in people at 3 T. I now use it to study brain injury after cardiac arrest."
+  ],
+
+  "biography": [
+    "I am a postdoctoral scientist at the Biomedical Imaging Research Institute at Cedars-Sinai Medical Center in Los Angeles, where I work with Dr. Debiao Li. My research is supported by an American Heart Association Postdoctoral Fellowship.",
+    "I trained as a physicist at Fudan University, where I graduated as valedictorian of the class of 2021 and spent an exchange semester at the University of California, Berkeley. I then moved to Johns Hopkins University for a PhD in biomedical engineering with Dr. Jiadi Xu at the F.M. Kirby Research Center for Functional Brain Imaging. Alongside the PhD I completed a master’s degree in biostatistics at the Bloomberg School of Public Health, which I use to evaluate image-based biomarkers.",
+    "My field is chemical exchange saturation transfer (CEST) MRI. During my PhD I measured how fast creatine’s protons exchange in the living brain, developed guanidino CEST (GuanCEST) for creatine-weighted imaging, validated it in mouse models of stroke and Alzheimer’s disease, and built a whole-brain acquisition for people at 3 T. I now apply it to brain injury after cardiac arrest.",
+    "Outside the lab, I co-founded BioCosmo, a volunteer community for overseas Chinese biomedical researchers, and served as president of the Association for Women in Science Greater Baltimore Chapter. I’m also a swimmer, with a few medals from invitational meets."
+  ],
+
+  "positions": [
+    { "when": "2025 to present", "what": "Postdoctoral Scientist, Biomedical Imaging Research Institute, Cedars-Sinai Medical Center", "detail": "Mentor: Debiao Li" },
+    { "when": "2021 to 2025", "what": "Graduate Research Assistant, Johns Hopkins University School of Medicine and the F.M. Kirby Research Center, Kennedy Krieger Institute", "detail": "Advisor: Jiadi Xu" }
+  ],
+  "education": [
+    { "when": "2021 to 2025", "what": "PhD in Biomedical Engineering, Johns Hopkins University School of Medicine", "detail": "Advisor: Jiadi Xu" },
+    { "when": "2022 to 2024", "what": "MHS in Biostatistics, Johns Hopkins Bloomberg School of Public Health", "detail": "Advisors: Mei-Cheng Wang and Daisy Zhu" },
+    { "when": "2017 to 2021", "what": "BS in Physics, Fudan University", "detail": "Valedictorian, class of 2021. Exchange semester in physics at the University of California, Berkeley, spring 2019." }
+  ],
+  "service": [
+    { "when": "BioCosmo", "what": "Co-founder (2022) and co-president of the Academic Branch", "detail": "<a href=\"https://biocosmo-world.netlify.app/\">BioCosmo</a> is a volunteer-run nonprofit community for overseas Chinese biomedical researchers, with about 2,000 members across more than 50 institutes. I help organize its academic seminars and career panels." },
+    { "when": "Association for Women in Science", "what": "President, Greater Baltimore Chapter, 2024 to 2025. Director of Membership, 2023 to 2024.", "detail": "Working toward an inclusive STEM community in the region through the <a href=\"https://www.awisbaltimore.org/home\">AWIS Greater Baltimore Chapter</a>." },
+    { "when": "Mentoring", "what": "Mentor, Women Mentoring Whiting, Johns Hopkins University, 2022 to 2023", "detail": "" },
+    { "when": "Peer review", "what": "More than 25 manuscript reviews, and abstract review for the ISMRM Annual Meeting from 2023 to 2025", "detail": "Journals include Magnetic Resonance in Medicine, NeuroImage, Alzheimer’s &amp; Dementia, NMR in Biomedicine, Journal of Magnetic Resonance Imaging, Scientific Reports, ACS Sensors, and Quantitative Imaging in Medicine and Surgery." }
+  ],
+
+  "research_intro": "Creatine buffers the brain’s energy supply, and its level shifts when mitochondria are under stress. My work builds the MRI tools to image it: first the physics, then validation in animal models, then scans fast enough for people and for patients.",
+  "research_areas": [
+    {
+      "id": "physics",
+      "card_title": "CEST exchange physics",
+      "card_text": "Measuring the proton exchange rate that makes creatine visible to CEST at 3 T.",
+      "title": "Creatine’s protons exchange slowly in the living brain",
+      "text": "CEST contrast depends on how fast a molecule’s protons swap with water. Test-tube measurements had suggested that creatine’s guanidino protons exchange quickly. We measured the rate in the mouse brain and found it far slower, which is what makes creatine-weighted imaging workable at 3 T, the field strength of clinical scanners.",
+      "image": "physics.jpg",
+      "alt": "Measured creatine signal near 2 ppm plotted with simulated curves for exchange rates from 100 to 1000 Hz. The 200 to 300 Hz curves fit the data best",
+      "papers": ["10.1002/mrm.29662", "10.1002/mrm.29876"]
+    },
+    {
+      "id": "preclinical",
+      "card_title": "Preclinical creatine imaging",
+      "card_text": "Isolating the creatine signal in creatine-deficient mice, then following it in stroke.",
+      "title": "Isolating the creatine signal, then following it in disease",
+      "text": "Comparing creatine-deficient and wild-type mice let us measure how much of the guanidino signal comes from creatine itself. We then tracked it in models of Alzheimer’s disease and of ischemic stroke at 9.4 T and 3 T, together with amide CEST for pH and amine CEST for neurotransmitters. The same approach maps creatine and phosphocreatine in skeletal muscle.",
+      "image": "mouse-models.jpg",
+      "alt": "Maps of a mouse brain after stroke at 9.4 T: T2, CEST reference, amide CEST and magnetization transfer, with the lesion outlined",
+      "papers": ["10.1002/mrm.29876", "10.1016/j.neuroimage.2024.120993", "10.1002/mrm.29907"]
+    },
+    {
+      "id": "human-brain",
+      "card_title": "Whole-brain mapping in people",
+      "card_text": "A stack-of-spirals acquisition that covers the whole cerebrum in about five minutes.",
+      "title": "Whole-brain creatine-weighted maps in a clinical scan time",
+      "text": "I showed that guanidino and amide CEST can be mapped in the human brain at 3 T, then built a 3D stack-of-spirals acquisition that covers the whole cerebrum in a scan short enough for clinical use. Early applications include gliomas, brain metastases and Parkinson’s disease.",
+      "image": "human-brain.jpg",
+      "alt": "Four axial guanidino CEST maps of a healthy human brain at 3 T",
+      "papers": ["10.1002/mrm.29440", "10.1002/mrm.30134"]
+    },
+    {
+      "id": "clinical",
+      "card_title": "Clinical applications",
+      "card_text": "Creatine-weighted imaging in Parkinson’s disease and in brain injury after cardiac arrest.",
+      "title": "Parkinson’s disease, and brain injury after cardiac arrest",
+      "text": "In people with Parkinson’s disease, creatine-weighted signal was lower in the caudate nucleus than in healthy controls, and signal in the thalamus was associated with motor severity. My current project, supported by an American Heart Association postdoctoral fellowship, develops high-resolution creatine mapping to assess mitochondrial dysfunction in the brain after cardiac arrest.",
+      "image": "patients.jpg",
+      "alt": "Scatter plot of creatine-weighted signal in a thalamic region against motor severity score in people with Parkinson’s disease",
+      "papers": ["10.1038/s41531-025-01203-9"]
+    }
+  ]
+}

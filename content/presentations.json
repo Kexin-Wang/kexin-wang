@@ -1,0 +1,27 @@
+{
+  "_how_to_edit": "Newest first within each list. Run python3 build.py after editing.",
+  "invited": [
+    { "when": "October 2024", "title": "GuanCEST in brain imaging: clinical implications and innovations", "where": "25th Anniversary Symposium of the F.M. Kirby Research Center, Baltimore" },
+    { "when": "October 2024", "title": "Guanidino CEST MRI: a novel technique for monitoring energy metabolism and arginine residues of proteins", "where": "F.M. Kirby MR Research Seminar, Baltimore" },
+    { "when": "July 2022", "title": "Age-dependent cerebrospinal fluid–tissue water exchange detected by non-invasive magnetization transfer indirect spin labeling MRI", "where": "International Society for Neurovascular Disease Annual Meeting, New York. Presented on behalf of Dr. Jiadi Xu." }
+  ],
+  "oral": [
+    { "when": "December 2024", "title": "Whole-cerebrum guanidino CEST mapping at 3 T: a feasibility study with a 3D stack-of-spirals gradient echo acquisition", "where": "RSNA Annual Meeting, Chicago" },
+    { "when": "August 2022", "title": "Guanidinium and amide CEST mapping of human brain by high spectral resolution CEST at 3 T", "where": "CEST Workshop, Atlanta" }
+  ],
+  "posters": [
+    { "when": "2025", "title": "Guanidino chemical exchange saturation transfer MRI (GuanCEST) signal intensity reductions as a surrogate biomarker for Parkinson’s disease", "where": "ISMRM Annual Meeting, Honolulu" },
+    { "when": "2025", "title": "Brain metabolic alteration in two mouse stroke models: a multi-field comparison via CEST MRI", "where": "ISMRM Annual Meeting, Honolulu" },
+    { "when": "2025", "title": "Distinct variations in metabolites, neurotransmitters and pH between two stroke models suggested by CEST MRI", "where": "International Stroke Conference, Los Angeles" },
+    { "when": "2024", "title": "Whole-cerebrum guanidino and amide CEST mapping at 3 T by 3D EPI GRE and 3D stack-of-spirals GRE acquisitions", "where": "ISMRM Annual Meeting, Singapore" },
+    { "when": "2024", "title": "A comparative analysis of CEST techniques for mapping muscle creatine and phosphocreatine at 3 T", "where": "ISMRM Annual Meeting, Singapore" },
+    { "when": "2023", "title": "Creatine CEST (CrCEST) MRI for Alzheimer’s disease detection at 3 T", "where": "World Molecular Imaging Congress, Prague" },
+    { "when": "2023", "title": "Decreased pH in the mouse brain of Alzheimer’s disease revealed by guanidinium and amide CEST at 3 T", "where": "ISMRM Annual Meeting, Toronto" },
+    { "when": "2023", "title": "The exchange rates of protein guanidinium protons in the mouse brain", "where": "ISMRM Annual Meeting, Toronto" },
+    { "when": "2023", "title": "The exchange rate of creatine CEST in mouse brain", "where": "ISMRM Annual Meeting, Toronto" },
+    { "when": "2021", "title": "Non-invasive assessment of hepatic venous pressure gradient based on MR flow imaging and computational fluid dynamics", "where": "MICCAI, Strasbourg and online" }
+  ],
+  "hosted": [
+    { "when": "June 2026", "title": "Navigating the new academic landscape: promotion and resilience in 2026", "where": "Host. BioCosmo online seminar with the Federation of Asian Professor Associations and the Asian Faculty Association at Yale." }
+  ]
+}

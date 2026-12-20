@@ -1,0 +1,13 @@
+{
+  "_how_to_edit": "Newest first. 'link' may point to a page of this site (for example honors.html) or to a full web address. Run python3 build.py after editing.",
+  "updates": [
+    { "date": "Jun 2026", "text": "Hosted “Navigating the new academic landscape: promotion and resilience in 2026,” a BioCosmo panel with the Federation of Asian Professor Associations and the Asian Faculty Association at Yale.", "label": "Service", "link": "biography.html#service" },
+    { "date": "Jun 2026", "text": "New paper in <em>Magnetic Resonance in Medicine</em> on tracking creatine and phosphocreatine dynamics in skeletal muscle with ultrafast Z-spectroscopy.", "label": "Paper", "link": "https://doi.org/10.1002/mrm.70464" },
+    { "date": "Feb 2026", "text": "New paper in <em>Magnetic Resonance in Medicine</em> on rapid water exchange between brain tissue and cerebrospinal fluid.", "label": "Paper", "link": "https://doi.org/10.1002/mrm.70298" },
+    { "date": "Jan 2026", "text": "American Heart Association Postdoctoral Fellowship begins, for creatine mapping of the brain after cardiac arrest.", "label": "Funding", "link": "honors.html#funding" },
+    { "date": "Dec 2025", "text": "Our study of creatine-weighted imaging in Parkinson’s disease was published in <em>npj Parkinson’s Disease</em>.", "label": "Paper", "link": "https://doi.org/10.1038/s41531-025-01203-9" },
+    { "date": "Late 2025", "text": "Joined the Biomedical Imaging Research Institute at Cedars-Sinai Medical Center as a Postdoctoral Scientist, after completing my PhD at Johns Hopkins University.", "label": "Biography", "link": "biography.html" },
+    { "date": "Oct 2025", "text": "Named a Siebel Scholar, Class of 2026.", "label": "Announcement", "link": "https://hub.jhu.edu/2025/10/13/johns-hopkins-siebel-scholars-2026" },
+    { "date": "May 2025", "text": "First place (CEST Study Group, application track) and second place (Psychiatry Study Group) for oral presentations at the ISMRM Annual Meeting in Honolulu.", "label": "Honors", "link": "honors.html#awards" }
+  ]
+}

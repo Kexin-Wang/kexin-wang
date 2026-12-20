@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Kexin Wang</title>
+<meta name="description" content="Research of Kexin Wang: CEST MRI for creatine mapping, from exchange physics and mouse models to whole-brain imaging in people and clinical studies.">
+<meta name="author" content="Kexin Wang">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<script>try{var t=localStorage.getItem('kw-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="index.html">Kexin Wang</a>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biography.html">Biography</a></li>
+          <li><a href="research.html" aria-current="page">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="presentations.html">Presentations</a></li>
+          <li><a href="honors.html">Honors</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button theme-toggle" type="button" aria-label="Switch between light and dark mode" title="Light / dark mode"><svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg></button>
+      <button class="icon-button nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="container">
+  <div class="page-head">
+    <h1 class="page-title">Research</h1>
+    <p class="page-lead">Creatine buffers the brain’s energy supply, and its level shifts when mitochondria are under stress. My work builds the MRI tools to image it: first the physics, then validation in animal models, then scans fast enough for people and for patients.</p>
+  </div>
+  <section class="section">
+    <div class="explainer">
+      <div class="prose">
+        <h2 class="section-title">How CEST sees creatine</h2>
+        <p>CEST MRI does not measure creatine directly. A radiofrequency pulse saturates protons at a chosen frequency, and where those protons exchange with water, the water signal drops. Sweeping the frequency gives a Z-spectrum, in which each exchanging group leaves a dip at its own offset.</p>
+        <p>Creatine&rsquo;s guanidino protons sit 2.0 ppm from water. Select a signal in the figure to see what it reports.</p>
+      </div>
+<figure class="fig" id="zfig" data-sel="guan">
+  <svg viewBox="0 0 400 250" role="img" aria-labelledby="zt zd">
+    <title id="zt">Schematic Z-spectrum</title>
+    <desc id="zd">Water signal plotted against saturation frequency offset, from 5 to minus 5 parts per million. The curve falls to near zero at 0 ppm, where water is saturated directly, and shows smaller dips at 3.5 ppm for amide protons, 2.0 ppm for guanidino protons and minus 3.5 ppm for relayed NOE.</desc>
+    <g class="grid"><line x1="46" y1="20" x2="390" y2="20"/></g>
+    <rect class="band" x="202.4" y="20" width="31.2" height="180"/>
+    <path class="pk pk-amide" d="M69.5,38.6 71,38.7 72.6,38.8 74.1,38.9 75.7,39 77.3,39.1 78.8,39.2 80.4,39.3 82,39.5 83.5,39.6 85.1,39.7 86.7,39.8 88.2,40 89.8,40.1 91.3,40.3 92.9,40.4 94.5,40.6 96,40.7 97.6,40.9 99.2,41 100.7,41.2 102.3,41.4 103.9,41.6 105.4,41.7 107,41.9 108.5,42.1 110.1,42.4 111.7,42.6 113.2,42.8 114.8,43.1 116.4,43.3 117.9,43.6 119.5,43.9 121.1,44.1 122.6,44.5 124.2,44.8 125.7,45.1 127.3,45.5 128.9,45.9 130.4,46.4 132,46.9 133.6,47.4 135.1,48 136.7,48.6 138.3,49.3 139.8,50.2 141.4,51.1 142.9,52.2 144.5,53.5 146.1,55.1 L146.1,55.8 144.5,54.3 142.9,53.1 141.4,52.1 139.8,51.2 138.3,50.5 136.7,49.9 135.1,49.4 133.6,49 132,48.6 130.4,48.4 128.9,48.2 127.3,48.1 125.7,48.1 124.2,48.2 122.6,48.4 121.1,48.8 119.5,49.3 117.9,50.1 116.4,51 114.8,52.1 113.2,53.2 111.7,54.3 110.1,55.1 108.5,55.2 107,54.7 105.4,53.5 103.9,52 102.3,50.5 100.7,48.9 99.2,47.6 97.6,46.4 96,45.4 94.5,44.6 92.9,43.9 91.3,43.3 89.8,42.8 88.2,42.3 86.7,41.9 85.1,41.5 83.5,41.2 82,40.9 80.4,40.7 78.8,40.4 77.3,40.2 75.7,40 74.1,39.8 72.6,39.6 71,39.5 69.5,39.3Z"/>
+    <path class="pk pk-guan" d="M121.1,48 122.6,47.6 124.2,47.3 125.7,47.1 127.3,47 128.9,47 130.4,47 132,47.1 133.6,47.2 135.1,47.4 136.7,47.6 138.3,47.9 139.8,48.2 141.4,48.5 142.9,48.9 144.5,49.2 146.1,49.7 147.6,50.1 149.2,50.6 150.8,51.1 152.3,51.7 153.9,52.3 155.5,53 157,53.7 158.6,54.4 160.1,55.2 161.7,56.1 163.3,57 164.8,58 166.4,59.1 168,60.3 169.5,61.5 171.1,62.9 172.7,64.4 174.2,65.9 175.8,67.7 177.3,69.5 178.9,71.6 180.5,73.8 182,76.2 183.6,78.8 185.2,81.7 L185.2,82.5 183.6,79.7 182,77.2 180.5,74.9 178.9,72.9 177.3,71 175.8,69.4 174.2,67.9 172.7,66.7 171.1,65.6 169.5,64.8 168,64.2 166.4,63.9 164.8,63.9 163.3,64.2 161.7,64.9 160.1,65.9 158.6,67 157,67.7 155.5,67.7 153.9,66.5 152.3,64.5 150.8,62.1 149.2,59.7 147.6,57.6 146.1,55.8 144.5,54.3 142.9,53.1 141.4,52.1 139.8,51.2 138.3,50.5 136.7,49.9 135.1,49.4 133.6,49 132,48.6 130.4,48.4 128.9,48.2 127.3,48.1 125.7,48.1 124.2,48.2 122.6,48.4 121.1,48.8Z"/>
+    <path class="pk pk-noe" d="M239.9,110.8 241.5,105.5 243,100.6 244.6,96.1 246.1,92 247.7,88.2 249.3,84.8 250.8,81.6 252.4,78.8 254,76.2 255.5,73.8 257.1,71.6 258.7,69.5 260.2,67.7 261.8,66 263.3,64.4 264.9,63 266.5,61.6 268,60.4 269.6,59.2 271.2,58.1 272.7,57.1 274.3,56.2 275.9,55.4 277.4,54.5 279,53.8 280.5,53.1 282.1,52.4 283.7,51.8 285.2,51.2 286.8,50.7 288.4,50.1 289.9,49.7 291.5,49.2 293.1,48.8 294.6,48.3 296.2,48 297.7,47.6 299.3,47.2 300.9,46.9 302.4,46.6 304,46.3 305.6,46 307.1,45.7 308.7,45.4 310.3,45.2 311.8,44.9 313.4,44.7 314.9,44.5 316.5,44.3 318.1,44.1 319.6,43.9 321.2,43.7 322.8,43.5 324.3,43.3 325.9,43.2 327.5,43 329,42.8 330.6,42.7 332.1,42.5 333.7,42.4 335.3,42.3 336.8,42.1 338.4,42 340,41.9 341.5,41.7 343.1,41.6 344.7,41.5 346.2,41.4 347.8,41.3 349.3,41.2 350.9,41.1 352.5,41 354,40.9 355.6,40.8 357.2,40.7 358.7,40.6 360.3,40.5 361.9,40.4 363.4,40.3 365,40.2 366.5,40.1 368.1,40.1 369.7,40 371.2,39.9 372.8,39.8 374.4,39.7 375.9,39.7 377.5,39.6 379.1,39.5 380.6,39.4 382.2,39.4 383.7,39.3 385.3,39.2 386.9,39.2 388.4,39.1 390,39 L390,41.4 388.4,41.6 386.9,41.8 385.3,41.9 383.7,42.1 382.2,42.3 380.6,42.5 379.1,42.8 377.5,43 375.9,43.2 374.4,43.5 372.8,43.8 371.2,44 369.7,44.3 368.1,44.6 366.5,45 365,45.3 363.4,45.7 361.9,46.1 360.3,46.5 358.7,46.9 357.2,47.3 355.6,47.8 354,48.3 352.5,48.8 350.9,49.4 349.3,49.9 347.8,50.5 346.2,51.1 344.7,51.7 343.1,52.3 341.5,53 340,53.6 338.4,54.2 336.8,54.7 335.3,55.2 333.7,55.7 332.1,56.1 330.6,56.5 329,56.7 327.5,56.9 325.9,57 324.3,57.1 322.8,57 321.2,56.9 319.6,56.7 318.1,56.5 316.5,56.3 314.9,56 313.4,55.7 311.8,55.5 310.3,55.2 308.7,54.9 307.1,54.7 305.6,54.5 304,54.3 302.4,54.2 300.9,54.1 299.3,54 297.7,54 296.2,54 294.6,54.1 293.1,54.2 291.5,54.3 289.9,54.5 288.4,54.7 286.8,55 285.2,55.3 283.7,55.7 282.1,56.1 280.5,56.5 279,57.1 277.4,57.7 275.9,58.3 274.3,59 272.7,59.8 271.2,60.7 269.6,61.6 268,62.6 266.5,63.8 264.9,65 263.3,66.4 261.8,67.8 260.2,69.4 258.7,71.2 257.1,73.1 255.5,75.3 254,77.6 252.4,80.1 250.8,82.9 249.3,86 247.7,89.3 246.1,93 244.6,97 243,101.5 241.5,106.3 239.9,111.6Z"/>
+    <path class="curve" d="M46,37.5 47.6,37.6 49.1,37.7 50.7,37.8 52.3,37.9 53.8,38 55.4,38.1 56.9,38.2 58.5,38.3 60.1,38.5 61.6,38.6 63.2,38.7 64.8,38.9 66.3,39 67.9,39.1 69.5,39.3 71,39.5 72.6,39.6 74.1,39.8 75.7,40 77.3,40.2 78.8,40.4 80.4,40.7 82,40.9 83.5,41.2 85.1,41.5 86.7,41.9 88.2,42.3 89.8,42.8 91.3,43.3 92.9,43.9 94.5,44.6 96,45.4 97.6,46.4 99.2,47.6 100.7,48.9 102.3,50.5 103.9,52 105.4,53.5 107,54.7 108.5,55.2 110.1,55.1 111.7,54.3 113.2,53.2 114.8,52.1 116.4,51 117.9,50.1 119.5,49.3 121.1,48.8 122.6,48.4 124.2,48.2 125.7,48.1 127.3,48.1 128.9,48.2 130.4,48.4 132,48.6 133.6,49 135.1,49.4 136.7,49.9 138.3,50.5 139.8,51.2 141.4,52.1 142.9,53.1 144.5,54.3 146.1,55.8 147.6,57.6 149.2,59.7 150.8,62.1 152.3,64.5 153.9,66.5 155.5,67.7 157,67.7 158.6,67 160.1,65.9 161.7,64.9 163.3,64.2 164.8,63.9 166.4,63.9 168,64.2 169.5,64.8 171.1,65.6 172.7,66.7 174.2,67.9 175.8,69.4 177.3,71 178.9,72.9 180.5,74.9 182,77.2 183.6,79.7 185.2,82.5 186.7,85.5 188.3,88.9 189.9,92.6 191.4,96.7 193,101.1 194.5,106 196.1,111.3 197.7,117.1 199.2,123.3 200.8,130 202.4,137.1 203.9,144.6 205.5,152.3 207.1,160.1 208.6,167.7 210.2,175 211.7,181.7 213.3,187.3 214.9,191.6 216.4,194.3 218,195.2 219.6,194.3 221.1,191.6 222.7,187.3 224.3,181.7 225.8,175.1 227.4,167.8 228.9,160.1 230.5,152.4 232.1,144.7 233.6,137.2 235.2,130.2 236.8,123.5 238.3,117.3 239.9,111.6 241.5,106.3 243,101.5 244.6,97 246.1,93 247.7,89.3 249.3,86 250.8,82.9 252.4,80.1 254,77.6 255.5,75.3 257.1,73.1 258.7,71.2 260.2,69.4 261.8,67.8 263.3,66.4 264.9,65 266.5,63.8 268,62.6 269.6,61.6 271.2,60.7 272.7,59.8 274.3,59 275.9,58.3 277.4,57.7 279,57.1 280.5,56.5 282.1,56.1 283.7,55.7 285.2,55.3 286.8,55 288.4,54.7 289.9,54.5 291.5,54.3 293.1,54.2 294.6,54.1 296.2,54 297.7,54 299.3,54 300.9,54.1 302.4,54.2 304,54.3 305.6,54.5 307.1,54.7 308.7,54.9 310.3,55.2 311.8,55.5 313.4,55.7 314.9,56 316.5,56.3 318.1,56.5 319.6,56.7 321.2,56.9 322.8,57 324.3,57.1 325.9,57 327.5,56.9 329,56.7 330.6,56.5 332.1,56.1 333.7,55.7 335.3,55.2 336.8,54.7 338.4,54.2 340,53.6 341.5,53 343.1,52.3 344.7,51.7 346.2,51.1 347.8,50.5 349.3,49.9 350.9,49.4 352.5,48.8 354,48.3 355.6,47.8 357.2,47.3 358.7,46.9 360.3,46.5 361.9,46.1 363.4,45.7 365,45.3 366.5,45 368.1,44.6 369.7,44.3 371.2,44 372.8,43.8 374.4,43.5 375.9,43.2 377.5,43 379.1,42.8 380.6,42.5 382.2,42.3 383.7,42.1 385.3,41.9 386.9,41.8 388.4,41.6 390,41.4"/>
+    <g class="axis">
+      <line x1="46" y1="200" x2="390" y2="200"/><line x1="46" y1="20" x2="46" y2="200"/>
+      <line x1="61.6" y1="200" x2="61.6" y2="204"/><line x1="92.9" y1="200" x2="92.9" y2="204"/><line x1="124.2" y1="200" x2="124.2" y2="204"/><line x1="155.5" y1="200" x2="155.5" y2="204"/><line x1="186.7" y1="200" x2="186.7" y2="204"/><line x1="218" y1="200" x2="218" y2="204"/><line x1="249.3" y1="200" x2="249.3" y2="204"/><line x1="280.5" y1="200" x2="280.5" y2="204"/><line x1="311.8" y1="200" x2="311.8" y2="204"/><line x1="343.1" y1="200" x2="343.1" y2="204"/><line x1="374.4" y1="200" x2="374.4" y2="204"/>
+      <line x1="42" y1="200" x2="46" y2="200"/><line x1="42" y1="110" x2="46" y2="110"/><line x1="42" y1="20" x2="46" y2="20"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="61.6" y="218">5</text><text x="92.9" y="218">4</text><text x="124.2" y="218">3</text><text x="155.5" y="218">2</text><text x="186.7" y="218">1</text><text x="218" y="218">0</text><text x="249.3" y="218">&minus;1</text><text x="280.5" y="218">&minus;2</text><text x="311.8" y="218">&minus;3</text><text x="343.1" y="218">&minus;4</text><text x="374.4" y="218">&minus;5</text>
+      <text x="218" y="242">Saturation offset from water (ppm)</text>
+      <text transform="translate(13 110) rotate(-90)">Water signal, S/S&#8320;</text>
+    </g>
+    <g text-anchor="end"><text x="38" y="204.5">0</text><text x="38" y="24.5">1</text></g>
+    <g text-anchor="middle">
+      <line class="tie" x1="108.5" y1="61" x2="108.5" y2="76"/><text class="lb lb-amide" x="108.5" y="90">amide</text>
+      <line class="tie" x1="155.5" y1="74" x2="155.5" y2="100"/><text class="lb lb-guan" x="151" y="114">guanidino</text>
+      <line class="tie" x1="327.5" y1="63" x2="327.5" y2="78"/><text class="lb lb-noe" x="327.5" y="92">rNOE</text>
+    </g>
+    <text class="lb lb-water" x="233" y="188">water</text>
+  </svg>
+  <div class="pools" role="group" aria-label="Signals in the spectrum">
+    <button type="button" class="pool" id="pool-amide" data-pool="amide" aria-pressed="false"><b>3.5 ppm</b>Amide</button>
+    <button type="button" class="pool" id="pool-guan" data-pool="guan" aria-pressed="true"><b>2.0 ppm</b>Guanidino</button>
+    <button type="button" class="pool" id="pool-water" data-pool="water" aria-pressed="false"><b>0 ppm</b>Water</button>
+    <button type="button" class="pool" id="pool-noe" data-pool="noe" aria-pressed="false"><b>&minus;3.5 ppm</b>rNOE</button>
+  </div>
+  <div class="notes" aria-live="polite">
+    <p class="note note-amide">Amide protons on mobile proteins and peptides. Their exchange with water slows as tissue turns acidic, which makes this signal a readout of pH, for example after a stroke.</p>
+    <p class="note note-guan">Guanidino protons, from creatine and from arginine residues in proteins. This is the signal behind creatine-weighted imaging (GuanCEST), the focus of my work.</p>
+    <p class="note note-water">Water itself. The radiofrequency pulse saturates water directly at 0 ppm, and every CEST effect is a small dip on the shoulders of this line.</p>
+    <p class="note note-noe">Relayed nuclear Overhauser effects from aliphatic protons in mobile proteins and lipids, on the opposite side of water from the amide and guanidino signals.</p>
+  </div>
+  <figcaption class="cap"><b>Schematic Z-spectrum.</b> How much water signal remains after a radiofrequency pulse saturates protons at each frequency offset. Peak sizes are exaggerated for clarity.</figcaption>
+</figure>
+
+    </div>
+  </section>
+  <section class="section" style="padding-top:28px">
+    <article class="area" id="physics">
+      <div>
+        <h2 class="area-title">Creatine’s protons exchange slowly in the living brain</h2>
+        <p class="area-text">CEST contrast depends on how fast a molecule’s protons swap with water. Test-tube measurements had suggested that creatine’s guanidino protons exchange quickly. We measured the rate in the mouse brain and found it far slower, which is what makes creatine-weighted imaging workable at 3 T, the field strength of clinical scanners.</p>
+        <ul class="area-papers">
+          <li><a href="https://doi.org/10.1002/mrm.29662">The exchange rate of creatine CEST in mouse brain</a>, <em>Magnetic Resonance in Medicine</em> 2023</li>
+          <li><a href="https://doi.org/10.1002/mrm.29876">Creatine mapping of the brain at 3T by CEST MRI</a>, <em>Magnetic Resonance in Medicine</em> 2024</li>
+        </ul>
+      </div>
+      <figure class="area-media"><img src="assets/img/research/physics.jpg" alt="Measured creatine signal near 2 ppm plotted with simulated curves for exchange rates from 100 to 1000 Hz. The 200 to 300 Hz curves fit the data best" width="640" height="480" loading="lazy"></figure>
+    </article>
+    <article class="area" id="preclinical">
+      <div>
+        <h2 class="area-title">Isolating the creatine signal, then following it in disease</h2>
+        <p class="area-text">Comparing creatine-deficient and wild-type mice let us measure how much of the guanidino signal comes from creatine itself. We then tracked it in models of Alzheimer’s disease and of ischemic stroke at 9.4 T and 3 T, together with amide CEST for pH and amine CEST for neurotransmitters. The same approach maps creatine and phosphocreatine in skeletal muscle.</p>
+        <ul class="area-papers">
+          <li><a href="https://doi.org/10.1002/mrm.29876">Creatine mapping of the brain at 3T by CEST MRI</a>, <em>Magnetic Resonance in Medicine</em> 2024</li>
+          <li><a href="https://doi.org/10.1016/j.neuroimage.2024.120993">Elucidating metabolite and pH variations in stroke through guanidino, amine and amide CEST MRI: a comparative multi-field study at 9.4T and 3T</a>, <em>NeuroImage</em> 2025</li>
+          <li><a href="https://doi.org/10.1002/mrm.29907">Simultaneous creatine and phosphocreatine mapping of skeletal muscle by CEST MRI at 3T</a>, <em>Magnetic Resonance in Medicine</em> 2024</li>
+        </ul>
+      </div>
+      <figure class="area-media"><img src="assets/img/research/mouse-models.jpg" alt="Maps of a mouse brain after stroke at 9.4 T: T2, CEST reference, amide CEST and magnetization transfer, with the lesion outlined" width="640" height="480" loading="lazy"></figure>
+    </article>
+    <article class="area" id="human-brain">
+      <div>
+        <h2 class="area-title">Whole-brain creatine-weighted maps in a clinical scan time</h2>
+        <p class="area-text">I showed that guanidino and amide CEST can be mapped in the human brain at 3 T, then built a 3D stack-of-spirals acquisition that covers the whole cerebrum in a scan short enough for clinical use. Early applications include gliomas, brain metastases and Parkinson’s disease.</p>
+        <ul class="area-papers">
+          <li><a href="https://doi.org/10.1002/mrm.29440">Guanidinium and amide CEST mapping of human brain by high spectral resolution CEST at 3 T</a>, <em>Magnetic Resonance in Medicine</em> 2023</li>
+          <li><a href="https://doi.org/10.1002/mrm.30134">Whole-cerebrum guanidino and amide CEST mapping at 3 T by a 3D stack-of-spirals gradient echo acquisition</a>, <em>Magnetic Resonance in Medicine</em> 2024</li>
+        </ul>
+      </div>
+      <figure class="area-media"><img src="assets/img/research/human-brain.jpg" alt="Four axial guanidino CEST maps of a healthy human brain at 3 T" width="640" height="480" loading="lazy"></figure>
+    </article>
+    <article class="area" id="clinical">
+      <div>
+        <h2 class="area-title">Parkinson’s disease, and brain injury after cardiac arrest</h2>
+        <p class="area-text">In people with Parkinson’s disease, creatine-weighted signal was lower in the caudate nucleus than in healthy controls, and signal in the thalamus was associated with motor severity. My current project, supported by an American Heart Association postdoctoral fellowship, develops high-resolution creatine mapping to assess mitochondrial dysfunction in the brain after cardiac arrest.</p>
+        <ul class="area-papers">
+          <li><a href="https://doi.org/10.1038/s41531-025-01203-9">Creatine-weighted imaging in patients with Parkinson’s disease</a>, <em>npj Parkinson’s Disease</em> 2025</li>
+        </ul>
+      </div>
+      <figure class="area-media"><img src="assets/img/research/patients.jpg" alt="Scatter plot of creatine-weighted signal in a thalamic region against motor severity score in people with Parkinson’s disease" width="640" height="480" loading="lazy"></figure>
+    </article>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <ul class="profile-links is-compact">
+      <li><a href="https://scholar.google.com/citations?user=-2pVtDQAAAAJ&amp;hl=en"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4.5"/><path d="M22 9v6"/></svg><span class="label">Google Scholar</span></a></li>
+      <li><a href="https://www.ncbi.nlm.nih.gov/myncbi/kexin.wang.1/bibliography/public/"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg><span class="label">PubMed</span></a></li>
+      <li><a href="https://www.linkedin.com/in/kexin-wang-500a38178/"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg><span class="label">LinkedIn</span></a></li>
+      <li class="email"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>Kexin.Wang (at) cshs (dot) org</span><button type="button" class="copy-email" data-user="Kexin.Wang" data-domain="cshs.org">Copy</button></li>
+    </ul>
+    <p class="footer-meta">&copy; 2026 Kexin Wang. Last updated December 2026.</p>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
