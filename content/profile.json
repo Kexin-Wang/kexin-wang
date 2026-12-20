@@ -25,24 +25,24 @@
   "updated": "December 2026",
 
   "about": [
-    "I am a postdoctoral scientist at the Biomedical Imaging Research Institute at Cedars-Sinai Medical Center, where I work with Dr. Debiao Li as an American Heart Association Postdoctoral Fellow.",
+    "I am a postdoctoral scientist at the Biomedical Imaging Research Institute at Cedars-Sinai Medical Center, where I work with Dr. <a href=\"https://www.cedars-sinai.edu/health-sciences-university/research/labs/li.html\">Debiao Li</a> as an American Heart Association Postdoctoral Fellow.",
     "I develop MRI methods that map the brain’s metabolism without contrast agents. My work centers on chemical exchange saturation transfer (CEST) MRI, which detects low-concentration molecules such as creatine through the water signal that every scanner already measures. During my PhD at Johns Hopkins University I developed guanidino CEST (GuanCEST) for creatine-weighted imaging and took it from mouse models to whole-brain scans in people at 3 T. I now use it to study brain injury after cardiac arrest."
   ],
 
   "biography": [
-    "I am a postdoctoral scientist at the Biomedical Imaging Research Institute at Cedars-Sinai Medical Center in Los Angeles, where I work with Dr. Debiao Li. My research is supported by an American Heart Association Postdoctoral Fellowship.",
-    "I trained as a physicist at Fudan University, where I graduated as valedictorian of the class of 2021 and spent an exchange semester at the University of California, Berkeley. I then moved to Johns Hopkins University for a PhD in biomedical engineering with Dr. Jiadi Xu at the F.M. Kirby Research Center for Functional Brain Imaging. Alongside the PhD I completed a master’s degree in biostatistics at the Bloomberg School of Public Health, which I use to evaluate image-based biomarkers.",
+    "I am a postdoctoral scientist at the Biomedical Imaging Research Institute at Cedars-Sinai Medical Center in Los Angeles, where I work with Dr. <a href=\"https://www.cedars-sinai.edu/health-sciences-university/research/labs/li.html\">Debiao Li</a>. My research is supported by an American Heart Association Postdoctoral Fellowship.",
+    "I trained as a physicist at Fudan University, where I graduated as valedictorian of the class of 2021 and spent an exchange semester at the University of California, Berkeley. I then moved to Johns Hopkins University for a PhD in biomedical engineering with Dr. <a href=\"https://www.kennedykrieger.org/kirby-research-center/about-us/people/center-personnel/jiadi-xu-ms-phd\">Jiadi Xu</a> at the F.M. Kirby Research Center for Functional Brain Imaging. Alongside the PhD I completed a master’s degree in biostatistics at the Bloomberg School of Public Health, which I use to evaluate image-based biomarkers.",
     "My field is chemical exchange saturation transfer (CEST) MRI. During my PhD I measured how fast creatine’s protons exchange in the living brain, developed guanidino CEST (GuanCEST) for creatine-weighted imaging, validated it in mouse models of stroke and Alzheimer’s disease, and built a whole-brain acquisition for people at 3 T. I now apply it to brain injury after cardiac arrest.",
     "Outside the lab, I co-founded BioCosmo, a volunteer community for overseas Chinese biomedical researchers, and served as president of the Association for Women in Science Greater Baltimore Chapter. I’m also a swimmer, with a few medals from invitational meets."
   ],
 
   "positions": [
-    { "when": "2025 to present", "what": "Postdoctoral Scientist, Biomedical Imaging Research Institute, Cedars-Sinai Medical Center", "detail": "Mentor: Debiao Li" },
-    { "when": "2021 to 2025", "what": "Graduate Research Assistant, Johns Hopkins University School of Medicine and the F.M. Kirby Research Center, Kennedy Krieger Institute", "detail": "Advisor: Jiadi Xu" }
+    { "when": "2025 to present", "what": "Postdoctoral Scientist, Biomedical Imaging Research Institute, Cedars-Sinai Medical Center", "detail": "Mentor: <a href=\"https://www.cedars-sinai.edu/health-sciences-university/research/labs/li.html\">Debiao Li</a>" },
+    { "when": "2021 to 2025", "what": "Graduate Research Assistant, Johns Hopkins University School of Medicine and the F.M. Kirby Research Center, Kennedy Krieger Institute", "detail": "Advisor: <a href=\"https://www.kennedykrieger.org/kirby-research-center/about-us/people/center-personnel/jiadi-xu-ms-phd\">Jiadi Xu</a>" }
   ],
   "education": [
-    { "when": "2021 to 2025", "what": "PhD in Biomedical Engineering, Johns Hopkins University School of Medicine", "detail": "Advisor: Jiadi Xu" },
-    { "when": "2022 to 2024", "what": "MHS in Biostatistics, Johns Hopkins Bloomberg School of Public Health", "detail": "Advisors: Mei-Cheng Wang and Daisy Zhu" },
+    { "when": "2021 to 2025", "what": "PhD in Biomedical Engineering, Johns Hopkins University School of Medicine", "detail": "Advisor: <a href=\"https://www.kennedykrieger.org/kirby-research-center/about-us/people/center-personnel/jiadi-xu-ms-phd\">Jiadi Xu</a>" },
+    { "when": "2022 to 2024", "what": "MHS in Biostatistics, Johns Hopkins Bloomberg School of Public Health", "detail": "Advisors: <a href=\"https://publichealth.jhu.edu/faculty/733/mei-cheng-wang\">Mei-Cheng Wang</a> and <a href=\"https://profiles.hopkinsmedicine.org/provider/daisy-zhu/2777700\">Daisy Zhu</a>" },
     { "when": "2017 to 2021", "what": "BS in Physics, Fudan University", "detail": "Valedictorian, class of 2021. Exchange semester in physics at the University of California, Berkeley, spring 2019." }
   ],
   "service": [

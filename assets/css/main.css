@@ -1,21 +1,21 @@
 /* Kexin Wang — site styles.
-   Color: cool paper and indigo ink with one raspberry accent. Type: STIX Two Text (the face of
+   Color: warm paper and near-black ink with one vermilion accent. Type: STIX Two Text (the face of
    scientific journals) for headings, IBM Plex Sans for reading. Layout: one 1080px column; text on
    the left, pictures (portrait, paper figures) in fixed-width slots so every list lines up. */
 
 :root {
-  --bg: #F6F7F9;
-  --surface: #FFFFFF;
-  --surface-2: #ECEEF3;
-  --text: #171C2B;
-  --muted: #525C6E;
-  --border: #D6DBE3;
-  --accent: #B3214F;
-  --accent-strong: #8C173C;
-  --accent-soft: #F8E6EC;
+  --bg: #EEEDE7;
+  --surface: #F9F8F4;
+  --surface-2: #E3E1D8;
+  --text: #15140F;
+  --muted: #5C5950;
+  --border: #D2D0C6;
+  --accent: #B8382A;
+  --accent-strong: #8E271C;
+  --accent-soft: #F1DDD6;
   --on-accent: #FFFFFF;
   --figure-bg: #FFFFFF;
-  --shadow: 0 1px 2px rgba(23, 28, 43, 0.05), 0 10px 28px rgba(23, 28, 43, 0.08);
+  --shadow: 0 1px 2px rgba(21, 20, 15, 0.05), 0 10px 28px rgba(21, 20, 15, 0.08);
   --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
   --font-serif: "STIX Two Text", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --radius: 12px;
@@ -26,17 +26,17 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #11141D; --surface: #181C28; --surface-2: #222838; --text: #E9EBF1; --muted: #A3ABBB;
-    --border: #2C3344; --accent: #FF7EA6; --accent-strong: #FFA5C0; --accent-soft: #3A1C2A;
-    --on-accent: #1B0B12; --figure-bg: #F3F4F7;
+    --bg: #15140F; --surface: #1E1C16; --surface-2: #2B2921; --text: #EEEDE7; --muted: #ABA79B;
+    --border: #39362D; --accent: #EC7765; --accent-strong: #F4A092; --accent-soft: #3D1F19;
+    --on-accent: #1C0A07; --figure-bg: #F4F3EE;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.35);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #11141D; --surface: #181C28; --surface-2: #222838; --text: #E9EBF1; --muted: #A3ABBB;
-  --border: #2C3344; --accent: #FF7EA6; --accent-strong: #FFA5C0; --accent-soft: #3A1C2A;
-  --on-accent: #1B0B12; --figure-bg: #F3F4F7;
+  --bg: #15140F; --surface: #1E1C16; --surface-2: #2B2921; --text: #EEEDE7; --muted: #ABA79B;
+  --border: #39362D; --accent: #EC7765; --accent-strong: #F4A092; --accent-soft: #3D1F19;
+  --on-accent: #1C0A07; --figure-bg: #F4F3EE;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.35);
   color-scheme: dark;
 }
@@ -53,6 +53,7 @@ body {
   overflow-wrap: break-word;
 }
 img { display: block; max-width: 100%; height: auto; }
+::selection { background: var(--accent); color: var(--on-accent); }
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--accent-strong); }
 h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; line-height: 1.22; letter-spacing: -0.005em; color: var(--text); margin: 0; text-wrap: balance; }
@@ -231,7 +232,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* figure viewer */
 .lightbox { width: min(1100px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
-.lightbox::backdrop { background: rgba(10, 12, 20, 0.72); }
+.lightbox::backdrop { background: rgba(21, 20, 15, 0.72); }
 .lightbox-inner { display: flex; flex-direction: column; max-height: calc(100vh - 34px); }
 .lightbox-bar { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 12px 12px 12px 18px; border-bottom: 1px solid var(--border); }
 .lightbox-caption { margin: 4px 0 0; font-size: 0.92rem; line-height: 1.45; }
