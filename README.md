@@ -14,7 +14,7 @@ I develop MRI methods that map the brain's metabolism without contrast agents. M
 | [exchange_rate_of_CrCEST](https://github.com/Kexin-Wang/exchange_rate_of_CrCEST) | Creatine CEST extraction and exchange-rate fitting from wild-type and creatine-deficient mice |
 | [BMsim](https://github.com/Kexin-Wang/BMsim) | Bloch-McConnell simulation of CEST experiments |
 | [CEST-Scout](https://github.com/Kexin-Wang/CEST-Scout) | A multi-agent LLM pipeline that pairs literature-grounded guidance with physics-based simulation to choose a CEST target for a tissue |
-| [COMET](https://github.com/Kexin-Wang/COMET) | Diffusion-based complex-valued reconstruction for cardiac MRI |
+
 
 ## Selected papers
 
