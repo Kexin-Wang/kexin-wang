@@ -2,7 +2,7 @@
 
 Postdoctoral Scientist at the Biomedical Imaging Research Institute, Cedars-Sinai Medical Center, Los Angeles.
 
-I develop MRI methods that map the brain's metabolism without contrast agents. My work centers on chemical exchange saturation transfer (CEST) MRI, which detects low-concentration molecules such as creatine through the water signal. During my PhD at Johns Hopkins University I developed guanidino CEST (GuanCEST) for creatine-weighted imaging and took it from mouse models to whole-brain scans in people at 3 T. I now use it to study brain injury after cardiac arrest, supported by an American Heart Association Postdoctoral Fellowship.
+I develop MRI methods that map the brain's metabolism without contrast agents. My work centers on chemical exchange saturation transfer (CEST) MRI, which detects low-concentration molecules such as creatine through the water signal. During my PhD at Johns Hopkins University I developed guanidino CEST (GuanCEST) for creatine-weighted imaging and took it from mouse models to whole-brain scans in people at 3 T. 
 
 **Website:** [kexin-wang.github.io/kexin-wang](https://kexin-wang.github.io/kexin-wang/) · [Google Scholar](https://scholar.google.com/citations?user=-2pVtDQAAAAJ&hl=en) · [PubMed](https://www.ncbi.nlm.nih.gov/myncbi/kexin.wang.1/bibliography/public/) · [LinkedIn](https://www.linkedin.com/in/kexin-wang-500a38178/)
 
